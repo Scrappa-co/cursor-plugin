@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "scrappa": {
+      "command": "npx",
+      "args": ["-y", "@anthropic-ai/mcp-remote", "https://scrappa.co/mcp"],
+      "env": {
+        "API_KEY": "${SCRAPPA_API_KEY}"
+      }
+    }
+  }
+}
