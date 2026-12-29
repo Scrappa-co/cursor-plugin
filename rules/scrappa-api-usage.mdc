@@ -5,12 +5,13 @@ alwaysApply: true
 
 scrappa-api-usage:
 
-- Always pass the `SCRAPPA_API_KEY` environment variable via the MCP server configuration. Never hardcode API keys.
-- Each Scrappa tool maps to a specific API endpoint. Use the tool name to identify the data source (e.g., `google-maps-directions`, `trustpilot-company-reviews`, `amazon-search`).
+- The MCP server configuration sends the API key from `SCRAPPA_API_KEY`. Never hardcode API keys.
+- The names in these rules and skills are endpoint names (e.g., `google-maps-directions`, `trustpilot-company-reviews`, `amazon-search`). Run them with the tool `call-endpoint`: set `endpoint` to the name and `params` to a JSON string with the parameters.
+- Use the tool `search-endpoints` to find other endpoints and to look up the parameters of an endpoint before the first call.
 - Use pagination parameters (`page`, `limit`, `per_page`) to control response size. Start with small result sets and paginate as needed.
 - When searching businesses or places, use the `gl` (country) and `hl` (language) parameters to localize results.
 - For Google Maps, use `simple-search` for quick lookups and `advanced-search` for filtered queries with coordinates and zoom level.
 - For review platforms (Trustpilot, Kununu, Google Reviews), search for the company first, then fetch reviews using the returned identifiers.
-- YouTube tools follow a consistent pattern: search first with `youtube-external-search`, then get details with `youtube-external-video`.
+- YouTube endpoints follow a consistent pattern: search first with `youtube-search`, then get details with `youtube-video`.
 - For flights, always provide IATA airport codes (e.g., JFK, LAX). Use `google-flights-airports` to look up codes if needed.
 - Amazon and Vinted searches support marketplace/country filtering via `domain` or `country` parameters.

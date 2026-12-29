@@ -1,7 +1,7 @@
 {
   "name": "scrappa",
   "displayName": "Scrappa",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Web Scraping API for AI agents. Access Google Maps, Search, Trustpilot, LinkedIn, Amazon, Vinted, Indeed, Google Flights, and 500+ data sources.",
   "author": {
     "name": "Scrappa",
@@ -22,5 +22,16 @@
     "google-flights",
     "indeed"
   ],
-  "logo": "assets/logo.svg"
+  "logo": "assets/logo.svg",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "SCRAPPA_API_KEY": {
+        "type": "string",
+        "title": "Scrappa API key",
+        "description": "Your key from https://scrappa.co/dashboard/api-keys"
+      }
+    },
+    "required": ["SCRAPPA_API_KEY"]
+  }
 }

@@ -11,7 +11,7 @@ Web Scraping API for AI agents. Access Google Maps, Search, Trustpilot, LinkedIn
 ## Setup
 
 1. Install the plugin from the Cursor Marketplace
-2. Set your `SCRAPPA_API_KEY` environment variable
+2. Enter your API key as `SCRAPPA_API_KEY` in the plugin variables, or set it as an environment variable before you start Cursor
 3. Start using Scrappa tools in Cursor
 
 ### Get your API key
