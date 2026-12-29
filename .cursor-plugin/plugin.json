@@ -7,6 +7,8 @@
     "name": "Scrappa",
     "email": "support@scrappa.co"
   },
+  "homepage": "https://scrappa.co",
+  "repository": "https://github.com/Scrappa-co/cursor-plugin",
   "license": "MIT",
   "keywords": [
     "scrappa",
