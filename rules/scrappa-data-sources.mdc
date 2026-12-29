@@ -9,7 +9,7 @@ scrappa-data-sources:
 
 - **Google Maps**: `simple-search`, `advanced-search`, `autocomplete`, `google-business-details`, `google-reviews`, `google-single-review`, `google-maps-photos`, `google-maps-directions`
 - **Google Search**: `search`, `google-search-light`, `google-search-autocomplete`, `google-images`, `google-videos`, `google-news`
-- **YouTube**: `youtube-external-search`, `youtube-external-video`, `youtube-external-channel`, `youtube-external-comments`, `youtube-external-related`, `youtube-external-chapters`, `youtube-external-trending`, `youtube-external-suggestions`, `youtube-external-channel-videos`, `youtube-external-channel-playlists`, `youtube-external-channel-community`, `youtube-external-playlist`, `youtube-external-proxies`, `youtube-external-locales`
+- **YouTube**: `youtube-search`, `youtube-video`, `youtube-transcript`, `youtube-channel`, `youtube-comments`, `youtube-related`, `youtube-chapters`, `youtube-trending`, `youtube-suggestions`, `youtube-channel-videos`, `youtube-channel-playlists`, `youtube-channel-community`, `youtube-playlist`, `youtube-locales`
 - **Reviews**: `trustpilot-company-search`, `trustpilot-company-details`, `trustpilot-company-reviews`, `trustpilot-categories`, `trustpilot-businesses`, `trustpilot-countries`, `kununu-search`, `kununu-company-details`, `kununu-reviews`, `kununu-profiles`, `kununu-industries`, `trustedshops-search`, `trustedshops-shop`, `trustedshops-reviews`, `trustedshops-markets`
 - **E-commerce**: `amazon-search`, `amazon-product`, `vinted-search`, `vinted-item-details`, `vinted-item-shipping`, `vinted-similar-items`, `vinted-user-profile`, `vinted-user-items`, `vinted-filters`, `vinted-suggestions`, `vinted-categories`
 - **Jobs**: `indeed-jobs`, `google-jobs`
