@@ -1,10 +1,10 @@
 # Scrappa - Cursor Plugin
 
-Web Scraping API for AI agents. Access Google Maps, Search, Trustpilot, LinkedIn, Amazon, Vinted, Indeed, Google Flights, and 50+ data sources directly from Cursor.
+Web Scraping API for AI agents. Access Google Maps, Search, Trustpilot, LinkedIn, Amazon, Vinted, Indeed, Google Flights, and 500+ data sources directly from Cursor.
 
 ## What's included
 
-- **MCP Server**: Connects Cursor to 70+ Scrappa API endpoints via Model Context Protocol
+- **MCP Server**: Connects Cursor to 3,000+ Scrappa API endpoints via Model Context Protocol
 - **Rules**: Best practices for API usage and a complete data source reference
 - **Skills**: Pre-built workflows for web research, business intelligence, product search, and travel planning
 
@@ -16,7 +16,7 @@ Web Scraping API for AI agents. Access Google Maps, Search, Trustpilot, LinkedIn
 
 ### Get your API key
 
-Sign up at [scrappa.co](https://scrappa.co) and get your API key from the dashboard.
+Sign up at [scrappa.co](https://scrappa.co/register?utm_source=github&utm_medium=repo&utm_campaign=cursor-plugin) and get your API key from the dashboard.
 
 ## Available data sources
 
@@ -42,8 +42,20 @@ Sign up at [scrappa.co](https://scrappa.co) and get your API key from the dashbo
 - `/product-search` - Search and compare products on Amazon and Vinted
 - `/travel-planner` - Plan trips with flights, hotels, and local recommendations
 
+## Guides with code examples
+
+Ready curl, Python and Node examples for single APIs:
+
+| Repository | What you get |
+|---|---|
+| [YouTube API](https://github.com/Scrappa-co/youtube-api) | Search, transcripts, comments, channels |
+| [Google Maps API](https://github.com/Scrappa-co/google-maps-api) | Places, reviews, popular times |
+| [Instagram API](https://github.com/Scrappa-co/instagram-api) | Profiles, posts, reels, comments |
+| [Similarweb API](https://github.com/Scrappa-co/similarweb-api) | Website traffic, rank, sources, keywords |
+| [Facebook Ad Library API](https://github.com/Scrappa-co/facebook-ad-library-api) | Meta ads, creatives, EU reach |
+
 ## Links
 
-- [Scrappa API Documentation](https://scrappa.co/docs)
-- [MCP Integration Guide](https://scrappa.co/docs/mcp-integration)
-- [API Playground](https://scrappa.co/docs/playground)
+- [Scrappa API Documentation](https://scrappa.co/docs?utm_source=github&utm_medium=repo&utm_campaign=cursor-plugin)
+- [MCP Integration Guide](https://scrappa.co/docs/mcp-integration?utm_source=github&utm_medium=repo&utm_campaign=cursor-plugin)
+- [API Playground](https://scrappa.co/docs/playground?utm_source=github&utm_medium=repo&utm_campaign=cursor-plugin)
